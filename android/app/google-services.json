@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831007007088",
+    "project_id": "antrian-baak-final-9c258",
+    "storage_bucket": "antrian-baak-final-9c258.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831007007088:android:ff34527f986dafd7646fb5",
+        "android_client_info": {
+          "package_name": "com.example.antrianbaak2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr4AYOz5wp9AA8suCOKSDQ1ZkhsHgcZ8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
